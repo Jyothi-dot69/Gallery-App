@@ -1,0 +1,35 @@
+/* Write your code here. */
+.app-container {
+  display: flex;
+  justify-content: center;
+}
+.gallery-container {
+  display: flex;
+  flex-direction: column;
+  width: 85%;
+  margin-top: 34px;
+  margin-bottom: 34px;
+  max-width: 1140px;
+}
+.gallery-img {
+  border-radius: 18px;
+}
+.heading {
+  font-family: 'Roboto';
+  font-size: 24px;
+  color: #1e293b;
+  font-weight: 500;
+  margin-top: 24px;
+}
+.paragraph {
+  font-family: 'Roboto';
+  font-size: 18px;
+  color: #64748b;
+  margin-top: 24px;
+}
+.thumbnails-list {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0px;
+}
